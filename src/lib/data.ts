@@ -176,3 +176,11 @@ export const EXTERNAL_LINKS = [
     href: 'https://www.idgarages.com/fr-fr/garage/castelsarrasin/GA5948_sarl-garage-brincat',
   },
 ]
+
+// Signature du pied de page (lanterne suspendue). Lien suivi (pas de nofollow) :
+// il transmet la popularité à lanterneweb.fr. entityId = @id du JSON-LD de lanterneweb.fr.
+export const SITE_CREDIT = {
+  name: 'Lanterne Web',
+  url: 'https://www.lanterneweb.fr',
+  entityId: 'https://www.lanterneweb.fr/#entreprise',
+} as const

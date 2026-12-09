@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { COMPANY_NAME, LOCATIONS, NAV_LINKS, EXTERNAL_LINKS } from '@/lib/data'
+import LanterneCredit from '@/components/layout/LanterneCredit'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -77,21 +78,11 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-16 pt-8 border-t border-brand-steel flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brand-muted font-sans">
-          <p>
+        <div className="mt-16 pt-3.5 border-t border-brand-steel flex items-start justify-between gap-6 text-xs text-brand-muted font-sans">
+          <p className="inline-flex min-h-11 items-center">
             © {currentYear} {COMPANY_NAME}. Tous droits réservés.
           </p>
-          <p>
-            Site réalisé par{' '}
-            <a
-              href="https://creation-sites-godino.fr"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors duration-200"
-            >
-              Pierre Godino
-            </a>
-          </p>
+          <LanterneCredit />
         </div>
       </div>
     </footer>

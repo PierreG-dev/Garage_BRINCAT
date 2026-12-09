@@ -8,6 +8,7 @@ import {
   COMPANY_EMAIL,
   LOCATIONS,
   EXTERNAL_LINKS,
+  SITE_CREDIT,
 } from '@/lib/data'
 
 export const ORGANIZATION_ID = `${CANONICAL_URL}/#organization`
@@ -198,6 +199,13 @@ export const siteJsonLd = {
       alternateName: COMPANY_NAME,
       inLanguage: 'fr-FR',
       publisher: { '@id': ORGANIZATION_ID },
+      // Même @id que le JSON-LD de lanterneweb.fr : relie les deux entités
+      creator: {
+        '@type': 'ProfessionalService',
+        '@id': SITE_CREDIT.entityId,
+        name: SITE_CREDIT.name,
+        url: SITE_CREDIT.url,
+      },
     },
     ...LOCATIONS.map(autoRepairNode),
   ],

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { DM_Sans, Outfit } from 'next/font/google'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
-import { COMPANY_NAME, COMPANY_SHORT, COMPANY_DESCRIPTION, CANONICAL_URL } from '@/lib/data'
+import { COMPANY_NAME, COMPANY_SHORT, COMPANY_DESCRIPTION, CANONICAL_URL, SITE_CREDIT } from '@/lib/data'
 import { siteJsonLd, OG_IMAGE_SIZE } from '@/lib/seo'
 import './globals.css'
 
@@ -46,8 +46,8 @@ export const metadata: Metadata = {
     'entretien véhicule Tarn-et-Garonne',
     'concessionnaire FIAT 82',
   ],
-  authors: [{ name: 'Pierre Godino', url: 'https://creation-sites-godino.fr' }],
-  creator: 'Pierre Godino',
+  authors: [{ name: SITE_CREDIT.name, url: SITE_CREDIT.url }],
+  creator: SITE_CREDIT.name,
   publisher: COMPANY_NAME,
   openGraph: {
     type: 'website',

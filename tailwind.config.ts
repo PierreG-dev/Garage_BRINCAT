@@ -21,6 +21,13 @@ const config: Config = {
           hover: "#1D4ED8",    /* blue-700 */
           light: "#3B82F6",    /* blue-500 */
         },
+        /* Couleurs de la signature Lanterne Web (footer) */
+        lw: {
+          rust: "#b4501c",
+          flame: "#f08a4b",
+          paper: "#f6e3d3",
+          glass: "#e8ddd0",
+        },
       },
       borderRadius: {
         DEFAULT: "0.5rem",
