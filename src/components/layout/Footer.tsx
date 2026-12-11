@@ -17,7 +17,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-brand-muted text-sm font-sans leading-relaxed max-w-sm mb-6">
-              Garage familial depuis plus de 50 ans. Concessionnaire FIAT, réparation toutes
+              Garage familial depuis plus de 50 ans. Agent FIAT, réparation toutes
               marques et entretien de camping-cars à Castelsarrasin et Montauban.
             </p>
             <div className="flex flex-col gap-2 text-sm text-brand-muted">

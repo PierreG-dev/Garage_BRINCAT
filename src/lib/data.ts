@@ -101,7 +101,7 @@ export const SERVICES: Service[] = [
     title: 'Vente véhicules',
     shortDesc: 'FIAT neuves et occasions',
     longDesc:
-      "En tant que concessionnaire FIAT, nous vendons des véhicules neufs et d'occasion. Si le modèle que vous cherchez n'est pas sur place, on peut le commander. Passez nous voir pour en parler ou faire un essai.",
+      "En tant qu'agent FIAT, nous vendons des véhicules neufs et d'occasion. Si le modèle que vous cherchez n'est pas sur place, on peut le commander. Passez nous voir pour en parler ou faire un essai.",
     image: '/images/service-vente.jpg',
     icon: 'key',
   },

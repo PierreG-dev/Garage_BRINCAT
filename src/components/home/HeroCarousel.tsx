@@ -7,9 +7,9 @@ import { useState, useEffect, useCallback, useRef } from 'react'
 const slides = [
   {
     src: '/images/hero-1.jpg',
-    alt: 'Le Garage BRINCAT à Castelsarrasin, concessionnaire FIAT',
+    alt: 'Le Garage BRINCAT à Castelsarrasin, agent FIAT',
     heading: 'Votre garage\nFIAT',
-    subheading: 'Concessionnaire FIAT à Castelsarrasin et Montauban depuis plus de 50 ans. Entretien, réparation et vente.',
+    subheading: 'Agent FIAT à Castelsarrasin et Montauban depuis plus de 50 ans. Entretien, réparation et vente.',
     cta: { label: 'Nos services', href: '/services' },
   },
   {

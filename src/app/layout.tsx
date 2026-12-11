@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     'SARL Brincat',
     'garage automobile 82',
     'entretien véhicule Tarn-et-Garonne',
-    'concessionnaire FIAT 82',
+    'agent FIAT 82',
   ],
   authors: [{ name: SITE_CREDIT.name, url: SITE_CREDIT.url }],
   creator: SITE_CREDIT.name,

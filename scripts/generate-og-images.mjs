@@ -17,7 +17,7 @@ const FONT = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
 const PHONES = 'Castelsarrasin 05 63 32 33 78  ·  Montauban 05 63 66 29 61'
 
 const IMAGES = [
-  { file: 'home.jpg', photo: 'images/hero-1.jpg', eyebrow: 'Concessionnaire FIAT depuis plus de 50 ans', title: 'Garage FIAT à Castelsarrasin et Montauban' },
+  { file: 'home.jpg', photo: 'images/hero-1.jpg', eyebrow: 'Agent FIAT depuis plus de 50 ans', title: 'Garage FIAT à Castelsarrasin et Montauban' },
   { file: 'services.jpg', photo: 'images/service-reparation.jpg', eyebrow: 'Nos services', title: 'Mécanique, carrosserie, dépannage et révision toutes marques' },
   { file: 'camping-car.jpg', photo: 'images/camping-car-bg.jpg', eyebrow: 'Garage agréé camping-car', title: 'Entretien et réparation de camping-cars en Tarn-et-Garonne' },
   { file: 'a-propos.jpg', photo: 'images/about.jpg', eyebrow: 'Notre histoire', title: 'Une entreprise familiale depuis plus de 50 ans' },

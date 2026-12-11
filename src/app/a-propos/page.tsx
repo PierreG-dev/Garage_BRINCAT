@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMetadata({
   title: 'Garage familial FIAT depuis plus de 50 ans',
   socialTitle: 'Garage BRINCAT : plus de 50 ans de garage familial FIAT',
   description:
-    'Le Garage BRINCAT est une entreprise familiale du Tarn-et-Garonne depuis plus de 50 ans. Concessionnaire FIAT à Castelsarrasin et Montauban, dix personnes à votre service.',
+    'Le Garage BRINCAT est une entreprise familiale du Tarn-et-Garonne depuis plus de 50 ans. Agent FIAT à Castelsarrasin et Montauban, dix personnes à votre service.',
   path: '/a-propos',
   image: '/images/og/a-propos.jpg',
   imageAlt: "L'équipe du Garage BRINCAT",
@@ -34,8 +34,8 @@ const milestones = [
     description: 'La famille BRINCAT ouvre son garage en Tarn-et-Garonne. C\'est alors un garage de mécanique indépendant.',
   },
   {
-    period: 'Concession FIAT',
-    description: 'Le garage devient concessionnaire FIAT. On vend désormais des voitures neuves en plus de les réparer.',
+    period: 'Réseau FIAT',
+    description: 'Le garage rejoint le réseau FIAT. On vend désormais des voitures neuves en plus de les réparer.',
   },
   {
     period: 'Agrément camping-car',
@@ -146,7 +146,7 @@ export default function AProposPage() {
               { value: '50+', label: 'Années d\'expérience' },
               { value: '2', label: 'Établissements' },
               { value: '10', label: 'Professionnels' },
-              { value: 'FIAT', label: 'Concessionnaire officiel' },
+              { value: 'FIAT', label: 'Agent officiel' },
             ].map((stat) => (
               <div key={stat.label}>
                 <p className="font-display font-bold text-4xl lg:text-5xl">{stat.value}</p>

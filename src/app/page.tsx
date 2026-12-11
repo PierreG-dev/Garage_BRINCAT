@@ -11,12 +11,12 @@ import { pageMetadata } from '@/lib/seo'
 export const metadata: Metadata = pageMetadata({
   title: 'Garage FIAT à Castelsarrasin et Montauban | Garage BRINCAT',
   absoluteTitle: true,
-  socialTitle: 'Garage BRINCAT, concessionnaire FIAT à Castelsarrasin et Montauban',
+  socialTitle: 'Garage BRINCAT, agent FIAT à Castelsarrasin et Montauban',
   description:
-    'Garage BRINCAT, concessionnaire FIAT à Castelsarrasin et Montauban depuis plus de 50 ans. Réparation toutes marques, carrosserie, entretien camping-car et dépannage en Tarn-et-Garonne.',
+    'Garage BRINCAT, agent FIAT à Castelsarrasin et Montauban depuis plus de 50 ans. Réparation toutes marques, carrosserie, entretien camping-car et dépannage en Tarn-et-Garonne.',
   path: '/',
   image: '/images/og/home.jpg',
-  imageAlt: 'Garage BRINCAT, concessionnaire FIAT à Castelsarrasin et Montauban',
+  imageAlt: 'Garage BRINCAT, agent FIAT à Castelsarrasin et Montauban',
 })
 
 export default function HomePage() {
